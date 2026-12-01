@@ -149,6 +149,11 @@ The following screenshots are stored in `assets/screenshots/`. Add the screensho
 
 ![TruthLens admin login screen](assets/screenshots/06-admin-login.png)
 
+### Admin Dashboard
+
+![TruthLens admin dashboard screen](assets/screenshots/07-admin-dashboard.png)
+
+
 ## Technology Stack
 
 **Frontend**
