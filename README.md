@@ -416,9 +416,21 @@ Potential research and engineering directions include:
 
 ## License
 
-This project is distributed under the MIT License. See the [LICENSE](LICENSE) file for details.
+**Copyright © 2026 Anshul Bhatt. All Rights Reserved.**
 
-The MIT License applies to the original project material to the extent that the project author owns or is authorized to license it. Third-party libraries, pretrained models, datasets, and external assets remain subject to their own licenses and terms.
+TruthLens is a proprietary software project.
+
+This repository is publicly available for viewing, personal evaluation, educational reference, and recruitment assessment.
+
+You may not copy, modify, reproduce, redistribute, sublicense, or commercially exploit this project or its original source code without prior written permission from the copyright owner.
+
+You may not claim this project or its original work as your own.
+
+Third-party libraries, dependencies, and assets remain subject to their respective licenses.
+
+For permissions, licensing enquiries, or other authorized use, please contact the copyright owner.
+
+See the [LICENSE](LICENSE) file for the complete licensing terms.
 
 ## Acknowledgements
 
