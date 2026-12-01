@@ -1,0 +1,148 @@
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# Python environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and generated files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+backend/.env
+frontend/.env
+
+# Dataset: exclude raw media files
+dataset/**/*.mp4
+dataset/**/*.avi
+dataset/**/*.mov
+dataset/**/*.mkv
+dataset/**/*.wav
+dataset/**/*.mp3
+dataset/**/*.m4a
+dataset/**/*.flac
+dataset/**/*.jpg
+dataset/**/*.jpeg
+dataset/**/*.png
+dataset/**/*.webp
+
+# Generated temporary files
+*.tmp
+*.temp
+*.log
+temp/
+tmp/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Build output
+frontend/build/
+frontend/dist/
+build/
+dist/
+
+# Coverage and test artifacts
+coverage/
+.nyc_output/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Generated Grad-CAM images from analyzed videos
+backend/gradcam/
+
+# Generated feature arrays
+dataset/fused/*.npy
+
+# Individual dataset transcripts and raw media
+dataset/transcripts/
+dataset/real/
+dataset/fake/
+dataset/frames/
+dataset/audio/
+
+# Generated Grad-CAM heatmaps from analyzed videos
+models/gradcam_explanations/heatmaps/
+
+# Generated machine-learning feature arrays
+dataset/bert_features/*.npy
+dataset/resnet_features/*.npy
+dataset/text_bert_features/*.npy
+
+# Exclude all datasets and generated outputs
+dataset/
+Outputs/
+results/
+backend/explanations/
+
+# Exclude generated evaluation and analysis artifacts
+models/baseline_results/
+models/error_analysis/
+models/final_evaluation/
+models/final_explainability/
+models/gradcam_explanations/
+models/shap_explanations/
+models/shap_explanations_official_2816/
+models/text_threshold_analysis/
+models/threshold_analysis/
+
+# Exclude generated feature arrays
+dataset/**/*.npy
+
+# Exclude generated explanation and prediction files
+*.log
+
+
+# Research, training and evaluation scripts (not required for application runtime)
+audit_dataset.py
+combine_xai_results.py
+create_fusion_dataset.py
+create_text_detection_split.py
+error_analysis.py
+extract_bert_features.py
+extract_resnet_features.py
+extract_text_bert_features.py
+final_eval.py
+final_evaluation.py
+generate_shap.py
+gradcam_explainability.py
+merge_results.py
+shap_explainability.py
+test_mongodb.py
+threshold_analysis.py
+threshold_text_xgboost.py
+train_text_xgboost.py
+train_xgboost.py
+transcribe_audio.py
+
+# Generated evaluation results
+models/test_predictions_46.csv
+models/test_results.json
+models/text_test_results.json
+models/text_validation_results.json
+models/validation_results.json
+models/xgboost.csv
